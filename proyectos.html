@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Practica Primer Pagina</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Estructura Semántica HTML</title> 
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Brush Script MT', cursive;
+      margin: 0;
+      position: relative;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #E6E6FA, #B0E0E6, #FFFACD);
+    }
+
+    nav {
+      background: linear-gradient(45deg, #C8A2C8, #87CEEB, #DDA0DD);
+      padding: 8px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      border-bottom: 3px solid #B19CD9;
+      position: relative;
+    }
+
+    .nav-name {
+      font-family: 'Lucida Handwriting', cursive;
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      letter-spacing: 1px;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    nav a{
+      color: #fff;
+      margin: 0 10px;
+      font-family: 'Lucida Handwriting', cursive;
+      font-size: 16px;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+      display: inline-block;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    }
+
+    nav a:hover{
+      background: linear-gradient(45deg, #B19CD9, #87CEEB);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    section {
+      background-color: #F3F4F6;
+      width: 60%;
+      padding: 20px;
+      min-height: 350px;
+      border-radius: 50px;
+
+      margin: 40px auto 0 auto;
+      background: #FFFACD;
+      padding: 30px;
+      border: 2px solid #DDA0DD;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    article {
+      margin-bottom: 20px;
+    }
+    h1,h2,h3,h4,h5,h6 {
+      color: #8A2BE2;
+      font-family: 'Lucida Handwriting', cursive;
+      font-style: italic;
+    }
+    p {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 18px;
+      color: #000000;
+      font-style: italic;
+    }
+    .img {
+      position: relative; 
+      height: 300px;      
+      border: 1px solid #ccc;
+    }
+    .tabla-info {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .tabla-info th {
+      background-color: #E0E7FF;
+      color: #333;
+      padding: 12px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .tabla-info td {
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .tabla-info tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .tabla-info tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    /* Responsive design for mobile */
+    @media (max-width: 768px) {
+      section {
+        width: 90%;
+        padding: 20px;
+        margin: 20px auto;
+      }
+      
+      .nav-name {
+        font-size: 18px;
+      }
+      
+      nav a {
+        font-size: 14px;
+        margin: 5px;
+        padding: 5px 10px;
+      }
+      
+      .tabla-info {
+        width: 100%;
+        font-size: 14px;
+      }
+      
+      .tabla-info th,
+      .tabla-info td {
+        padding: 8px;
+      }
+      
+      h1, h2, h3 {
+        font-size: 20px;
+      }
+      
+      p {
+        font-size: 16px;
+      }
+    }
+
+    /* For tablets */
+    @media (min-width: 769px) and (max-width: 1024px) {
+      section {
+        width: 80%;
+      }
+      
+      nav a {
+        font-size: 15px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-name">Orianny peñate villamarin</div>
+    <div class="nav-links">
+      <a href="index.html">Biografía Personal</a>
+      <a href="experiencia.html">Experiencia Laboral</a>
+      <a href="proyectos.html">Proyectos a Futuro</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+   </nav>
+  <section>
+    <h2>Proyectos a Futuro</h2>
+    <p>
+      Como futura arquitecta, mis objetivos se centran en desarrollar proyectos que integren innovación, sostenibilidad y compromiso social. 
+      Quiero que mi trabajo no solo aporte a la estética de los espacios, sino que también genere un impacto positivo en las comunidades y en el medio ambiente.
+    </p>
+
+    <ul>
+      <li>
+        <h3>Arquitectura sostenible y bioclimática</h3>
+        <p>Diseñar viviendas y espacios públicos que aprovechen luz solar y ventilación cruzada, usando materiales reciclables y de bajo impacto.</p>
+      </li>
+      <li>
+        <h3>Diseño urbano inclusivo</h3>
+        <p>Planificar ciudades accesibles y seguras, con áreas verdes, ciclovías y espacios recreativos que mejoren la calidad de vida.</p>
+      </li>
+      <li>
+        <h3>Conservación del patrimonio</h3>
+        <p>Participar en proyectos de restauración que preserven el valor cultural mientras se adaptan a necesidades actuales.</p>
+      </li>
+      <li>
+        <h3>Innovación tecnológica</h3>
+        <p>Aplicar BIM, modelado 3D y realidad aumentada para optimizar diseño y obra, explorando nuevos materiales eficientes.</p>
+      </li>
+      <li>
+        <h3>Proyección internacional</h3>
+        <p>Colaborar en equipos multiculturales y llevar propuestas con enfoque sostenible a contextos globales.</p>
+      </li>
+    </ul>
+
+    <blockquote>
+      “Sueño con diseñar espacios que trasciendan el tiempo, conecten a las personas con su entorno y sean un legado de sostenibilidad y creatividad para las futuras generaciones.”
+    </blockquote>
+
+    <h2>Información Personal</h2>
+
+    <table class="tabla-info">
+      <thead>
+        <tr>
+          <th colspan="2">Información Personal</th>
+        </tr>
+        <tr>
+          <th>Campo</th>
+          <th>Información</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nombre</td>
+          <td>Orianny Peñate villamarin</td>
+        </tr>
+        <tr>
+          <td>Edad</td>
+          <td>26 años</td>
+        </tr>
+        <tr>
+          <td>Idiomas</td>
+          <td>Español, Inglés intermedio , Frances , Italiano</td>
+        </tr>
+        <tr>
+          <td>Profesión</td>
+          <td>Estudiante de Arquitectura</td>
+        </tr>
+        <tr>
+          <td>Cargo Actual</td>
+          <td>Estudiante universitaria</td>
+        </tr>
+        <tr>
+          <td>Ciudad</td>
+          <td>Cali, Colombia</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</body>
+
+</html>
+
+</body>
+
+</html>

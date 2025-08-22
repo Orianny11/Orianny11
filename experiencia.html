@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Practica Primer Pagina</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Estructura Semántica HTML</title> 
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Brush Script MT', cursive;
+      margin: 0;
+      position: relative;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #E6E6FA, #B0E0E6, #FFFACD);
+    }
+
+    nav {
+      background: linear-gradient(45deg, #C8A2C8, #87CEEB, #DDA0DD);
+      padding: 8px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      border-bottom: 3px solid #B19CD9;
+      position: relative;
+    }
+
+    .nav-name {
+      font-family: 'Lucida Handwriting', cursive;
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      letter-spacing: 1px;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    nav a{
+      color: #fff;
+      margin: 0 10px;
+      font-family: 'Lucida Handwriting', cursive;
+      font-size: 16px;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+      display: inline-block;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    }
+
+    nav a:hover{
+      background: linear-gradient(45deg, #B19CD9, #87CEEB);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    section {
+      background-color: #F3F4F6;
+      width: 60%;
+      padding: 20px;
+      min-height: 350px;
+      border-radius: 50px;
+
+      margin: 40px auto 0 auto;
+      background: #FFFACD;
+      padding: 30px;
+      border: 2px solid #DDA0DD;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    article {
+      margin-bottom: 20px;
+    }
+    h1,h2,h3,h4,h5,h6 {
+      color: #8A2BE2;
+      font-family: 'Lucida Handwriting', cursive;
+      font-style: italic;
+    }
+    p {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 18px;
+      color: #000000;
+      font-style: italic;
+    }
+    .img {
+      position: relative; 
+      height: 300px;      
+      border: 1px solid #ccc;
+    }
+    .videos {
+      display: flex;        /* los pone uno al lado del otro */
+      justify-content: center; /* centrados */
+      gap: 20px;            /* espacio entre los videos */
+      flex-wrap: wrap;      /* si la pantalla es pequeña, bajan a otra fila */
+    }
+
+    .videos video {
+      width: 300px;   /* ancho del video */
+      height: auto;   /* mantiene la proporción */
+      border-radius: 10px;  /* esquinas redondeadas */
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.3); /* sombra para que se vean más elegantes */
+    }
+
+    /* Responsive design for mobile */
+    @media (max-width: 768px) {
+      section {
+        width: 90%;
+        padding: 20px;
+        margin: 20px auto;
+      }
+      
+      .nav-name {
+        font-size: 18px;
+      }
+      
+      nav a {
+        font-size: 14px;
+        margin: 5px;
+        padding: 5px 10px;
+      }
+      
+      .videos {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .videos video {
+        width: 100%;
+        max-width: 280px;
+      }
+      
+      h1, h2, h3 {
+        font-size: 20px;
+      }
+      
+      p {
+        font-size: 16px;
+      }
+    }
+
+    /* For tablets */
+    @media (min-width: 769px) and (max-width: 1024px) {
+      section {
+        width: 80%;
+      }
+      
+      nav a {
+        font-size: 15px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-name">Orianny peñate villamarin</div>
+    <div class="nav-links">
+      <a href="index.html">Biografía Personal</a>
+      <a href="experiencia.html">Experiencia Laboral</a>
+      <a href="proyectos.html">Proyectos a Futuro</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+   </nav>
+  <section>
+    <h2>Experiencia Laboral / Académica</h2>
+    <ul>
+      <li>Prácticas académicas en talleres de diseño arquitectónico, desarrollando propuestas conceptuales, maquetas físicas y modelos digitales en AutoCAD y Revit.</li>
+      <li>Colaboración en proyectos estudiantiles internacionales, trabajando en equipo con estudiantes de diferentes países y enriqueciendo la visión cultural y técnica.</li>
+      <li>Participación en concursos universitarios de diseño urbano, enfocándose en soluciones innovadoras y sostenibles para el desarrollo de comunidades.</li>
+      <li>Voluntariado en actividades de urbanismo comunitario, apoyando la planificación de espacios públicos funcionales y accesibles.</li>
+      <li>Asistencia en proyectos académicos de conservación del patrimonio arquitectónico, aprendiendo metodologías de análisis y restauración.</li>
+      <li>Producción de renderizados y visualizaciones 3D para la presentación de proyectos en clase y exhibiciones estudiantiles.</li>
+      <li>Colaboración en investigación sobre materiales de construcción alternativos y bioclimáticos, aplicados a prototipos en el aula.</li>
+    </ul>
+
+    <h3>Mis trabajos</h3>
+    <div class="videos">
+      <video controls>
+        <source src="video-ARQ1.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+      </video>
+      <video controls>
+        <source src="Video-ARQ2.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+      </video>
+    </div>
+  </section>
+
+</body>
+
+</html>
